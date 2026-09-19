@@ -1,0 +1,1 @@
+内容按 [CC BY 4.0](https://github.com/CacinieP/music-research/blob/master/LICENSE) 共享。源版本：[a2e4e91](https://github.com/CacinieP/music-research/commit/a2e4e910ea45fb5b4607a39e46c0ba4943ecf46c)。请在源仓库修改正文，再重新生成 Wiki。
