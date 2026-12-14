@@ -6,7 +6,7 @@
 
 [English](https://github.com/CacinieP/music-research/wiki/references)
 
-核对日期：2026-09-19。论文均链接到原始来源；年份默认表示所链接预印本的首次提交年份，若同时列会议年份则明确区分。产品发布、预印本与正式出版可能不同年。这里核对文献身份与简要主题，不代表重新复现其实验结果。
+核对日期：2026-09-19。YuE2 与 HeartMuLa 于 2026-12-14 增补。论文均链接到原始来源；年份默认表示所链接预印本的首次提交年份，若同时列会议年份则明确区分。产品发布、预印本与正式出版可能不同年。这里核对文献身份与简要主题，不代表重新复现其实验结果。ACE Music v1 Flash 是产品仓库而不是论文，只在生成笔记中引用，不列入本表。
 
 <a name="section-38052ebbd012bf7d3585"></a>
 
@@ -38,6 +38,8 @@
 | [YuE: Scaling Open Foundation Models for Long-Form Music Generation](https://arxiv.org/abs/2503.08638) | Ruibin Yuan et al. | 2025 | 长时歌词到歌曲生成 |
 | [ACE-Step: A Step Towards Music Generation Foundation Model](https://arxiv.org/abs/2506.00045) | Junmin Gong et al. | 2025 | DCAE、线性 Transformer、扩散与 REPA |
 | [ACE-Step 1.5: Pushing the Boundaries of Open-Source Music Generation](https://arxiv.org/abs/2602.00744) | Junmin Gong et al. | 2026 | 后续版本，语言模型规划与 DiT 生成 |
+| [YuE2: Unifying Symbolic and Audio Music Generation at Frontier Quality](https://arxiv.org/abs/2609.33757) | Ruibin Yuan et al. | 2026 | 先做符号规划，再预测语义 token 与声学潜变量 |
+| [HeartMuLa: A Family of Open Sourced Music Foundation Models](https://arxiv.org/abs/2601.10547) | Dongchao Yang et al. | 2026 | 编解码、歌词、对齐与歌曲生成模型族 |
 | [Multitrack Music Transformer](https://arxiv.org/abs/2207.06983) | Hao-Wen Dong et al. | 2022 | 多轨符号表示，ICASSP 2023 |
 
 <a name="section-6a38d3d48e6876fdaa5e"></a>

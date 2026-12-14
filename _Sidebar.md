@@ -21,6 +21,7 @@
 - [music-understanding-mir-zh](https://github.com/CacinieP/music-research/wiki/docs--notes--music-understanding-mir-zh)
 - [music-understanding-mir](https://github.com/CacinieP/music-research/wiki/docs--notes--music-understanding-mir)
 - [review-2026-09-19](https://github.com/CacinieP/music-research/wiki/docs--review-2026-09-19)
+- [review-2026-12-14](https://github.com/CacinieP/music-research/wiki/docs--review-2026-12-14)
 - [reading-guide-zh](https://github.com/CacinieP/music-research/wiki/docs--surveys--reading-guide-zh)
 - [reading-guide](https://github.com/CacinieP/music-research/wiki/docs--surveys--reading-guide)
 - [personal-thoughts](https://github.com/CacinieP/music-research/wiki/docs--thoughts--personal-thoughts)

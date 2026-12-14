@@ -7,5 +7,6 @@
 - [cookbook](https://github.com/CacinieP/music-research/wiki/docs--cookbook)
 - [notes](https://github.com/CacinieP/music-research/wiki/docs--notes)
 - [review-2026-09-19](https://github.com/CacinieP/music-research/wiki/docs--review-2026-09-19)
+- [review-2026-12-14](https://github.com/CacinieP/music-research/wiki/docs--review-2026-12-14)
 - [surveys](https://github.com/CacinieP/music-research/wiki/docs--surveys)
 - [thoughts](https://github.com/CacinieP/music-research/wiki/docs--thoughts)

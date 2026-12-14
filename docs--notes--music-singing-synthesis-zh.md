@@ -4,7 +4,7 @@
 
 # 歌声合成（SVS）：技术研究笔记
 
-内容核对日期：2026-09-19。涵盖乐谱条件歌声、声学模型、波形生成、可控性、歌声转换、数据集与评测。
+内容核对日期：2026-09-19。涵盖乐谱条件歌声、声学模型、波形生成、可控性、歌声转换、数据集与评测。歌词到歌曲的交叉引用于 2026-12-14 更新。
 
 > English version: [music-singing-synthesis.md](https://github.com/CacinieP/music-research/wiki/docs--notes--music-singing-synthesis)
 
@@ -121,7 +121,7 @@
 
 [SingSong](https://arxiv.org/abs/2301.12662)（Donahue 等，2023）从输入歌声生成**器乐伴奏**，适配 AudioLM，并使用源分离得到的人声/伴奏对训练。它不是扩散 SVS 模型，也不是歌声提取后再合成的方法。
 
-YuE、ACE-Step 等歌词到歌曲模型可生成带伴奏的人声，详见[音乐生成](https://github.com/CacinieP/music-research/wiki/docs--notes--music-generation-zh)。MusicGen 的 chroma 条件不保证歌词可懂、音符精确或音素时序正确。近似歌声的音频不等于经验证的 SVS 接口。
+YuE、YuE2、ACE-Step 1.5、HeartMuLa 等歌词到歌曲模型可生成带伴奏的人声，详见[音乐生成](https://github.com/CacinieP/music-research/wiki/docs--notes--music-generation-zh)。MusicGen 的 chroma 条件不保证歌词可懂、音符精确或音素时序正确。近似歌声的音频不等于经验证的 SVS 接口。
 
 <a name="section-a486ff44b8412169b53e"></a>
 

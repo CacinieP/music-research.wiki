@@ -4,7 +4,7 @@
 
 # Singing Voice Synthesis (SVS): Technical Research Notes
 
-Research notes checked on 2026-09-19. Covers score-conditioned singing, acoustic models, waveform generation, controllability, voice conversion, datasets, and evaluation.
+Research notes checked on 2026-09-19. Covers score-conditioned singing, acoustic models, waveform generation, controllability, voice conversion, datasets, and evaluation. The lyrics-to-song cross-reference was updated on 2026-12-14.
 
 > 中文版：[music-singing-synthesis-zh.md](https://github.com/CacinieP/music-research/wiki/docs--notes--music-singing-synthesis-zh)
 
@@ -121,7 +121,7 @@ Commercial score/lyrics editors such as [ACE Studio](https://acestudio.ai/) and 
 
 [SingSong](https://arxiv.org/abs/2301.12662) (Donahue et al., 2023) generates **instrumental accompaniment from input singing**. It adapts AudioLM and uses source-separated vocal/instrumental pairs for training. It is neither a diffusion SVS model nor a singing extraction-and-resynthesis method.
 
-Lyrics-to-song models such as YuE and ACE-Step produce vocals with accompaniment; see [music generation](https://github.com/CacinieP/music-research/wiki/docs--notes--music-generation). MusicGen's chroma conditioning is not a guarantee of intelligible lyrics, exact notes, or phoneme timing. Do not equate singing-like audio with a validated SVS interface.
+Lyrics-to-song models such as YuE, YuE2, ACE-Step 1.5, and HeartMuLa produce vocals with accompaniment; see [music generation](https://github.com/CacinieP/music-research/wiki/docs--notes--music-generation). MusicGen's chroma conditioning is not a guarantee of intelligible lyrics, exact notes, or phoneme timing. Do not equate singing-like audio with a validated SVS interface.
 
 <a name="section-8ddf6d4751833c7eb09c"></a>
 
